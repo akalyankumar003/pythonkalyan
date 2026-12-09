@@ -1,0 +1,1 @@
+"""ShopIntel API package."""

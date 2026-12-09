@@ -1,0 +1,1401 @@
+[
+  {
+    "sku": "SI-0123",
+    "name": "iPhone 13 Pro",
+    "brand": "Apple",
+    "category": "Smartphones",
+    "description": "The iPhone 13 Pro is a cutting-edge smartphone with a powerful camera system, high-performance chip, and stunning display. It offers advanced features for users who demand top-notch technology. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "SMA-APP-IPH-123",
+      "Catalog category": "Smartphones",
+      "Catalog weight": "8",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 82340,
+    "price": 69990,
+    "stock": 45,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-123-1.webp",
+    "images": [
+      "/products/catalog-123-1.webp",
+      "/products/catalog-123-2.webp",
+      "/products/catalog-123-3.webp"
+    ]
+  },
+  {
+    "sku": "SI-0126",
+    "name": "Oppo F19 Pro Plus",
+    "brand": "Oppo",
+    "category": "Smartphones",
+    "description": "The Oppo F19 Pro Plus is a feature-rich smartphone with a focus on camera capabilities. It boasts advanced photography features and a powerful performance for a premium user experience. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "SMA-OPP-OPP-126",
+      "Catalog category": "Smartphones",
+      "Catalog weight": "6",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 25870,
+    "price": 21990,
+    "stock": 48,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-126-1.webp",
+    "images": [
+      "/products/catalog-126-1.webp",
+      "/products/catalog-126-2.webp",
+      "/products/catalog-126-3.webp"
+    ]
+  },
+  {
+    "sku": "SI-0128",
+    "name": "Realme C35",
+    "brand": "Realme",
+    "category": "Smartphones",
+    "description": "The Realme C35 is a budget-friendly smartphone with a focus on providing essential features for everyday use. It offers a reliable performance and user-friendly experience. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "SMA-REA-REA-128",
+      "Catalog category": "Smartphones",
+      "Catalog weight": "2",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 14110,
+    "price": 11990,
+    "stock": 3,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-128-1.webp",
+    "images": [
+      "/products/catalog-128-1.webp",
+      "/products/catalog-128-2.webp",
+      "/products/catalog-128-3.webp"
+    ]
+  },
+  {
+    "sku": "SI-0133",
+    "name": "Samsung Galaxy S10",
+    "brand": "Samsung",
+    "category": "Smartphones",
+    "description": "The Samsung Galaxy S10 is a flagship device featuring a dynamic AMOLED display, versatile camera system, and powerful performance. It represents innovation and excellence in smartphone technology. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "SMA-SAM-SAM-133",
+      "Catalog category": "Smartphones",
+      "Catalog weight": "9",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 35280,
+    "price": 29990,
+    "stock": 23,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-133-1.webp",
+    "images": [
+      "/products/catalog-133-1.webp",
+      "/products/catalog-133-2.webp",
+      "/products/catalog-133-3.webp"
+    ]
+  },
+  {
+    "sku": "SI-0136",
+    "name": "Vivo X21",
+    "brand": "Vivo",
+    "category": "Smartphones",
+    "description": "The Vivo X21 is a premium smartphone with a focus on cutting-edge technology. It features an in-display fingerprint sensor, a high-resolution display, and advanced camera capabilities. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "SMA-VIV-VIV-136",
+      "Catalog category": "Smartphones",
+      "Catalog weight": "10",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 23520,
+    "price": 19990,
+    "stock": 26,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-136-1.webp",
+    "images": [
+      "/products/catalog-136-1.webp",
+      "/products/catalog-136-2.webp",
+      "/products/catalog-136-3.webp"
+    ]
+  },
+  {
+    "sku": "SI-0078",
+    "name": "Apple MacBook Pro 14 Inch Space Grey",
+    "brand": "Apple",
+    "category": "Laptops",
+    "description": "The MacBook Pro 14 Inch in Space Grey is a powerful and sleek laptop, featuring Apple's M1 Pro chip for exceptional performance and a stunning Retina display. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "LAP-APP-APP-078",
+      "Catalog category": "Laptops",
+      "Catalog weight": "9",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 176460,
+    "price": 149990,
+    "stock": 32,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-78-1.webp",
+    "images": [
+      "/products/catalog-78-1.webp",
+      "/products/catalog-78-2.webp",
+      "/products/catalog-78-3.webp"
+    ]
+  },
+  {
+    "sku": "SI-0079",
+    "name": "Asus Zenbook Pro Dual Screen Laptop",
+    "brand": "Asus",
+    "category": "Laptops",
+    "description": "The Asus Zenbook Pro Dual Screen Laptop is a high-performance device with dual screens, providing productivity and versatility for creative professionals. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "LAP-ASU-ASU-079",
+      "Catalog category": "Laptops",
+      "Catalog weight": "9",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 141160,
+    "price": 119990,
+    "stock": 33,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-79-1.webp",
+    "images": [
+      "/products/catalog-79-1.webp",
+      "/products/catalog-79-2.webp",
+      "/products/catalog-79-3.webp"
+    ]
+  },
+  {
+    "sku": "SI-0080",
+    "name": "Huawei Matebook X Pro",
+    "brand": "Huawei",
+    "category": "Laptops",
+    "description": "The Huawei Matebook X Pro is a slim and stylish laptop with a high-resolution touchscreen display, offering a premium experience for users on the go. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "LAP-HUA-HUA-080",
+      "Catalog category": "Laptops",
+      "Catalog weight": "9",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 117640,
+    "price": 99990,
+    "stock": 34,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-80-1.webp",
+    "images": [
+      "/products/catalog-80-1.webp",
+      "/products/catalog-80-2.webp",
+      "/products/catalog-80-3.webp"
+    ]
+  },
+  {
+    "sku": "SI-0081",
+    "name": "Lenovo Yoga 920",
+    "brand": "Lenovo",
+    "category": "Laptops",
+    "description": "The Lenovo Yoga 920 is a 2-in-1 convertible laptop with a flexible hinge, allowing you to use it as a laptop or tablet, offering versatility and portability. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "LAP-LEN-LEN-081",
+      "Catalog category": "Laptops",
+      "Catalog weight": "9",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 94110,
+    "price": 79990,
+    "stock": 35,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-81-1.webp",
+    "images": [
+      "/products/catalog-81-1.webp",
+      "/products/catalog-81-2.webp",
+      "/products/catalog-81-3.webp"
+    ]
+  },
+  {
+    "sku": "SI-0082",
+    "name": "New DELL XPS 13 9300 Laptop",
+    "brand": "Dell",
+    "category": "Laptops",
+    "description": "The New DELL XPS 13 9300 Laptop is a compact and powerful device, featuring a virtually borderless InfinityEdge display and high-end performance for various tasks. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "LAP-DEL-DEL-082",
+      "Catalog category": "Laptops",
+      "Catalog weight": "2",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 129400,
+    "price": 109990,
+    "stock": 36,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-82-1.webp",
+    "images": [
+      "/products/catalog-82-1.webp",
+      "/products/catalog-82-2.webp",
+      "/products/catalog-82-3.webp"
+    ]
+  },
+  {
+    "sku": "SI-0099",
+    "name": "Amazon Echo Plus",
+    "brand": "Amazon",
+    "category": "Electronics",
+    "description": "The Amazon Echo Plus is a smart speaker with built-in Alexa voice control. It features premium sound quality and serves as a hub for controlling smart home devices. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "MOB-AMA-AMA-099",
+      "Catalog category": "Electronics",
+      "Catalog weight": "5",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 9400,
+    "price": 7990,
+    "stock": 21,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-99-1.webp",
+    "images": [
+      "/products/catalog-99-1.webp",
+      "/products/catalog-99-2.webp"
+    ]
+  },
+  {
+    "sku": "SI-0103",
+    "name": "Apple HomePod Mini Cosmic Grey",
+    "brand": "Apple",
+    "category": "Electronics",
+    "description": "The Apple HomePod Mini in Cosmic Grey is a compact smart speaker that delivers impressive audio and integrates seamlessly with the Apple ecosystem for a smart home experience. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "MOB-APP-APP-103",
+      "Catalog category": "Electronics",
+      "Catalog weight": "10",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 11750,
+    "price": 9990,
+    "stock": 25,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-103-1.webp",
+    "images": [
+      "/products/catalog-103-1.webp"
+    ]
+  },
+  {
+    "sku": "SI-0159",
+    "name": "iPad Mini 2021 Starlight",
+    "brand": "Apple",
+    "category": "Electronics",
+    "description": "The iPad Mini 2021 in Starlight is a compact and powerful tablet from Apple. Featuring a stunning Retina display, powerful A-series chip, and a sleek design, it offers a premium tablet experience. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "TAB-APP-IPA-159",
+      "Catalog category": "Electronics",
+      "Catalog weight": "5",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 47050,
+    "price": 39990,
+    "stock": 49,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-159-1.webp",
+    "images": [
+      "/products/catalog-159-1.webp",
+      "/products/catalog-159-2.webp",
+      "/products/catalog-159-3.webp"
+    ]
+  },
+  {
+    "sku": "SI-0160",
+    "name": "Samsung Galaxy Tab S8 Plus Grey",
+    "brand": "Samsung",
+    "category": "Electronics",
+    "description": "The Samsung Galaxy Tab S8 Plus in Grey is a high-performance Android tablet by Samsung. With a large AMOLED display, powerful processor, and S Pen support, it's ideal for productivity and entertainment. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "TAB-SAM-SAM-160",
+      "Catalog category": "Electronics",
+      "Catalog weight": "1",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 76460,
+    "price": 64990,
+    "stock": 18,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-160-1.webp",
+    "images": [
+      "/products/catalog-160-1.webp",
+      "/products/catalog-160-2.webp",
+      "/products/catalog-160-3.webp"
+    ]
+  },
+  {
+    "sku": "SI-0161",
+    "name": "Samsung Galaxy Tab White",
+    "brand": "Samsung",
+    "category": "Electronics",
+    "description": "The Samsung Galaxy Tab in White is a sleek and versatile Android tablet. With a vibrant display, long-lasting battery, and a range of features, it offers a great user experience for various tasks. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "TAB-SAM-SAM-161",
+      "Catalog category": "Electronics",
+      "Catalog weight": "5",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 29400,
+    "price": 24990,
+    "stock": 19,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-161-1.webp",
+    "images": [
+      "/products/catalog-161-1.webp",
+      "/products/catalog-161-2.webp",
+      "/products/catalog-161-3.webp"
+    ]
+  },
+  {
+    "sku": "SI-0100",
+    "name": "Apple Airpods",
+    "brand": "Apple",
+    "category": "Headphones",
+    "description": "The Apple Airpods offer a seamless wireless audio experience. With easy pairing, high-quality sound, and Siri integration, they are perfect for on-the-go listening. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "MOB-APP-APP-100",
+      "Catalog category": "Headphones",
+      "Catalog weight": "4",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 15280,
+    "price": 12990,
+    "stock": 22,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-100-1.webp",
+    "images": [
+      "/products/catalog-100-1.webp",
+      "/products/catalog-100-2.webp",
+      "/products/catalog-100-3.webp"
+    ]
+  },
+  {
+    "sku": "SI-0101",
+    "name": "Apple AirPods Max Silver",
+    "brand": "Apple",
+    "category": "Headphones",
+    "description": "The Apple AirPods Max in Silver are premium over-ear headphones with high-fidelity audio, adaptive EQ, and active noise cancellation. Experience immersive sound in style. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "MOB-APP-APP-101",
+      "Catalog category": "Headphones",
+      "Catalog weight": "2",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 58810,
+    "price": 49990,
+    "stock": 23,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-101-1.webp",
+    "images": [
+      "/products/catalog-101-1.webp"
+    ]
+  },
+  {
+    "sku": "SI-0107",
+    "name": "Beats Flex Wireless Earphones",
+    "brand": "Beats",
+    "category": "Headphones",
+    "description": "The Beats Flex Wireless Earphones offer a comfortable and versatile audio experience. With magnetic earbuds and up to 12 hours of battery life, they are ideal for everyday use. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "MOB-BEA-BEA-107",
+      "Catalog category": "Headphones",
+      "Catalog weight": "8",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 5870,
+    "price": 4990,
+    "stock": 29,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-107-1.webp",
+    "images": [
+      "/products/catalog-107-1.webp"
+    ]
+  },
+  {
+    "sku": "SI-C019",
+    "name": "Sony MDR-7506",
+    "brand": "Sony",
+    "category": "Headphones",
+    "description": "Professional over-ear monitoring headphones shown in their wired configuration. The illustration is a genuine photograph or historical scan of the named product. This academic listing has sample INR prices excluding tax and sample inventory; no actual sale is offered.",
+    "specifications": {
+      "Type": "Headphones",
+      "Catalog edition": "Photographed model",
+      "Image license": "Public domain",
+      "Image credit": "ycarppi (talk)"
+    },
+    "original_price": 12930,
+    "price": 10990,
+    "stock": 21,
+    "min_stock": 5,
+    "supplier": "Academic sample collection",
+    "image": "/products/commons-sony-mdr-7506.jpg",
+    "images": [
+      "/products/commons-sony-mdr-7506.jpg"
+    ]
+  },
+  {
+    "sku": "SI-C020",
+    "name": "Sennheiser HD 600",
+    "brand": "Sennheiser",
+    "category": "Headphones",
+    "description": "Open-back over-ear headphones. Photograph shows the named HD 600 model. The illustration is a genuine photograph or historical scan of the named product. This academic listing has sample INR prices excluding tax and sample inventory; no actual sale is offered.",
+    "specifications": {
+      "Type": "Headphones",
+      "Catalog edition": "Photographed model",
+      "Image license": "CC BY-SA 3.0",
+      "Image credit": "Ulfbastel bzw. :de:Benutzer:Benutzer123&amp;action=edit&amp;redlink=1"
+    },
+    "original_price": 35280,
+    "price": 29990,
+    "stock": 21,
+    "min_stock": 5,
+    "supplier": "Academic sample collection",
+    "image": "/products/commons-sennheiser-hd-600.jpg",
+    "images": [
+      "/products/commons-sennheiser-hd-600.jpg"
+    ]
+  },
+  {
+    "sku": "SI-0083",
+    "name": "Blue & Black Check Shirt",
+    "brand": "Fashion Trends",
+    "category": "Fashion",
+    "description": "The Blue & Black Check Shirt is a stylish and comfortable men's shirt featuring a classic check pattern. Made from high-quality fabric, it's suitable for both casual and semi-formal occasions. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "MEN-FAS-BLU-083",
+      "Catalog category": "Fashion",
+      "Catalog weight": "4",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 1750,
+    "price": 1490,
+    "stock": 37,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-83-1.webp",
+    "images": [
+      "/products/catalog-83-1.webp",
+      "/products/catalog-83-2.webp",
+      "/products/catalog-83-3.webp"
+    ]
+  },
+  {
+    "sku": "SI-0084",
+    "name": "Gigabyte Aorus Men Tshirt",
+    "brand": "Gigabyte",
+    "category": "Fashion",
+    "description": "The Gigabyte Aorus Men Tshirt is a cool and casual shirt for gaming enthusiasts. With the Aorus logo and sleek design, it's perfect for expressing your gaming style. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "MEN-GIG-GIG-084",
+      "Catalog category": "Fashion",
+      "Catalog weight": "4",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 1400,
+    "price": 1190,
+    "stock": 38,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-84-1.webp",
+    "images": [
+      "/products/catalog-84-1.webp",
+      "/products/catalog-84-2.webp",
+      "/products/catalog-84-3.webp"
+    ]
+  },
+  {
+    "sku": "SI-0085",
+    "name": "Man Plaid Shirt",
+    "brand": "Classic Wear",
+    "category": "Fashion",
+    "description": "The Man Plaid Shirt is a timeless and versatile men's shirt with a classic plaid pattern. Its comfortable fit and casual style make it a wardrobe essential for various occasions. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "MEN-CLA-PLA-085",
+      "Catalog category": "Fashion",
+      "Catalog weight": "3",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 2110,
+    "price": 1790,
+    "stock": 39,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-85-1.webp",
+    "images": [
+      "/products/catalog-85-1.webp",
+      "/products/catalog-85-2.webp",
+      "/products/catalog-85-3.webp"
+    ]
+  },
+  {
+    "sku": "SI-0086",
+    "name": "Man Short Sleeve Shirt",
+    "brand": "Casual Comfort",
+    "category": "Fashion",
+    "description": "The Man Short Sleeve Shirt is a breezy and stylish option for warm days. With a comfortable fit and short sleeves, it's perfect for a laid-back yet polished look. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "MEN-CAS-SHO-086",
+      "Catalog category": "Fashion",
+      "Catalog weight": "2",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 1520,
+    "price": 1290,
+    "stock": 40,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-86-1.webp",
+    "images": [
+      "/products/catalog-86-1.webp",
+      "/products/catalog-86-2.webp",
+      "/products/catalog-86-3.webp"
+    ]
+  },
+  {
+    "sku": "SI-0087",
+    "name": "Men Check Shirt",
+    "brand": "Urban Chic",
+    "category": "Fashion",
+    "description": "The Men Check Shirt is a classic and versatile shirt featuring a stylish check pattern. Suitable for various occasions, it adds a smart and polished touch to your wardrobe. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "MEN-URB-CHE-087",
+      "Catalog category": "Fashion",
+      "Catalog weight": "10",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 1870,
+    "price": 1590,
+    "stock": 41,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-87-1.webp",
+    "images": [
+      "/products/catalog-87-1.webp",
+      "/products/catalog-87-2.webp",
+      "/products/catalog-87-3.webp"
+    ]
+  },
+  {
+    "sku": "SI-0088",
+    "name": "Nike Air Jordan 1 Red And Black",
+    "brand": "Nike",
+    "category": "Footwear",
+    "description": "The Nike Air Jordan 1 in Red and Black is an iconic basketball sneaker known for its stylish design and high-performance features, making it a favorite among sneaker enthusiasts and athletes. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "MEN-NIK-NIK-088",
+      "Catalog category": "Footwear",
+      "Catalog weight": "3",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 10580,
+    "price": 8990,
+    "stock": 42,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-88-1.webp",
+    "images": [
+      "/products/catalog-88-1.webp",
+      "/products/catalog-88-2.webp",
+      "/products/catalog-88-3.webp"
+    ]
+  },
+  {
+    "sku": "SI-0089",
+    "name": "Nike Baseball Cleats",
+    "brand": "Nike",
+    "category": "Footwear",
+    "description": "Nike Baseball Cleats are designed for maximum traction and performance on the baseball field. They provide stability and support for players during games and practices. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "MEN-NIK-NIK-089",
+      "Catalog category": "Footwear",
+      "Catalog weight": "9",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 7640,
+    "price": 6490,
+    "stock": 43,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-89-1.webp",
+    "images": [
+      "/products/catalog-89-1.webp",
+      "/products/catalog-89-2.webp",
+      "/products/catalog-89-3.webp"
+    ]
+  },
+  {
+    "sku": "SI-0090",
+    "name": "Puma Future Rider Trainers",
+    "brand": "Puma",
+    "category": "Footwear",
+    "description": "The Puma Future Rider Trainers offer a blend of retro style and modern comfort. Perfect for casual wear, these trainers provide a fashionable and comfortable option for everyday use. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "MEN-PUM-PUM-090",
+      "Catalog category": "Footwear",
+      "Catalog weight": "6",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 7050,
+    "price": 5990,
+    "stock": 44,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-90-1.webp",
+    "images": [
+      "/products/catalog-90-1.webp",
+      "/products/catalog-90-2.webp",
+      "/products/catalog-90-3.webp"
+    ]
+  },
+  {
+    "sku": "SI-0091",
+    "name": "Sports Sneakers Off White & Red",
+    "brand": "Off White",
+    "category": "Footwear",
+    "description": "The Sports Sneakers in Off White and Red combine style and functionality, making them a fashionable choice for sports enthusiasts. The red and off-white color combination adds a bold and energetic touch. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "MEN-OFF-SPO-091",
+      "Catalog category": "Footwear",
+      "Catalog weight": "7",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 4690,
+    "price": 3990,
+    "stock": 45,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-91-1.webp",
+    "images": [
+      "/products/catalog-91-1.webp",
+      "/products/catalog-91-2.webp",
+      "/products/catalog-91-3.webp"
+    ]
+  },
+  {
+    "sku": "SI-0092",
+    "name": "Sports Sneakers Off White Red",
+    "brand": "Off White",
+    "category": "Footwear",
+    "description": "Another variant of the Sports Sneakers in Off White Red, featuring a unique design. These sneakers offer style and comfort for casual occasions. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "MEN-OFF-SPO-092",
+      "Catalog category": "Footwear",
+      "Catalog weight": "9",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 5050,
+    "price": 4290,
+    "stock": 46,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-92-1.webp",
+    "images": [
+      "/products/catalog-92-1.webp",
+      "/products/catalog-92-2.webp",
+      "/products/catalog-92-3.webp"
+    ]
+  },
+  {
+    "sku": "SI-0051",
+    "name": "Boxed Blender",
+    "brand": "Everyday Essentials",
+    "category": "Home appliances",
+    "description": "The Boxed Blender is a powerful and compact blender perfect for smoothies, shakes, and more. Its convenient design and multiple functions make it a versatile kitchen appliance. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "KIT-BRD-BOX-051",
+      "Catalog category": "Home appliances",
+      "Catalog weight": "1",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 4110,
+    "price": 3490,
+    "stock": 37,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-51-1.webp",
+    "images": [
+      "/products/catalog-51-1.webp",
+      "/products/catalog-51-2.webp",
+      "/products/catalog-51-3.webp"
+    ]
+  },
+  {
+    "sku": "SI-0056",
+    "name": "Electric Stove",
+    "brand": "Everyday Essentials",
+    "category": "Home appliances",
+    "description": "The Electric Stove provides a portable and efficient cooking solution. Ideal for small kitchens or as an additional cooking surface for various culinary needs. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "KIT-BRD-ELE-056",
+      "Catalog category": "Home appliances",
+      "Catalog weight": "5",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 5870,
+    "price": 4990,
+    "stock": 42,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-56-1.webp",
+    "images": [
+      "/products/catalog-56-1.webp",
+      "/products/catalog-56-2.webp",
+      "/products/catalog-56-3.webp"
+    ]
+  },
+  {
+    "sku": "SI-0061",
+    "name": "Hand Blender",
+    "brand": "Everyday Essentials",
+    "category": "Home appliances",
+    "description": "The Hand Blender is a versatile kitchen appliance for blending, pureeing, and mixing. Its compact design and powerful motor make it a convenient tool for various recipes. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "KIT-BRD-HAN-061",
+      "Catalog category": "Home appliances",
+      "Catalog weight": "5",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 2930,
+    "price": 2490,
+    "stock": 0,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-61-1.webp",
+    "images": [
+      "/products/catalog-61-1.webp"
+    ]
+  },
+  {
+    "sku": "SI-0066",
+    "name": "Microwave Oven",
+    "brand": "Everyday Essentials",
+    "category": "Home appliances",
+    "description": "The Microwave Oven is a versatile kitchen appliance for quick and efficient cooking, reheating, and defrosting. Its compact size makes it suitable for various kitchen setups. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "KIT-BRD-MIC-066",
+      "Catalog category": "Home appliances",
+      "Catalog weight": "9",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 10580,
+    "price": 8990,
+    "stock": 20,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-66-1.webp",
+    "images": [
+      "/products/catalog-66-1.webp",
+      "/products/catalog-66-2.webp",
+      "/products/catalog-66-3.webp"
+    ]
+  },
+  {
+    "sku": "SI-0047",
+    "name": "Table Lamp",
+    "brand": "Everyday Essentials",
+    "category": "Home appliances",
+    "description": "The Table Lamp is a functional and decorative lighting solution for your living space. With a modern design, it provides both ambient and task lighting, enhancing the atmosphere. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "HOM-BRD-TAB-047",
+      "Catalog category": "Home appliances",
+      "Catalog weight": "4",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 2340,
+    "price": 1990,
+    "stock": 33,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-47-1.webp",
+    "images": [
+      "/products/catalog-47-1.webp"
+    ]
+  },
+  {
+    "sku": "SI-0011",
+    "name": "Annibale Colombo Bed",
+    "brand": "Annibale Colombo",
+    "category": "Furniture",
+    "description": "The Annibale Colombo Bed is a luxurious and elegant bed frame, crafted with high-quality materials for a comfortable and stylish bedroom. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "FUR-ANN-ANN-011",
+      "Catalog category": "Furniture",
+      "Catalog weight": "10",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 70580,
+    "price": 59990,
+    "stock": 29,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-11-1.webp",
+    "images": [
+      "/products/catalog-11-1.webp",
+      "/products/catalog-11-2.webp",
+      "/products/catalog-11-3.webp"
+    ]
+  },
+  {
+    "sku": "SI-0012",
+    "name": "Annibale Colombo Sofa",
+    "brand": "Annibale Colombo",
+    "category": "Furniture",
+    "description": "The Annibale Colombo Sofa is a sophisticated and comfortable seating option, featuring exquisite design and premium upholstery for your living room. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "FUR-ANN-ANN-012",
+      "Catalog category": "Furniture",
+      "Catalog weight": "6",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 58810,
+    "price": 49990,
+    "stock": 30,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-12-1.webp",
+    "images": [
+      "/products/catalog-12-1.webp",
+      "/products/catalog-12-2.webp",
+      "/products/catalog-12-3.webp"
+    ]
+  },
+  {
+    "sku": "SI-0013",
+    "name": "Bedside Table African Cherry",
+    "brand": "Furniture Co.",
+    "category": "Furniture",
+    "description": "The Bedside Table in African Cherry is a stylish and functional addition to your bedroom, providing convenient storage space and a touch of elegance. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "FUR-FUR-BED-013",
+      "Catalog category": "Furniture",
+      "Catalog weight": "2",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 14110,
+    "price": 11990,
+    "stock": 31,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-13-1.webp",
+    "images": [
+      "/products/catalog-13-1.webp",
+      "/products/catalog-13-2.webp",
+      "/products/catalog-13-3.webp"
+    ]
+  },
+  {
+    "sku": "SI-0014",
+    "name": "Knoll Saarinen Executive Conference Chair",
+    "brand": "Knoll",
+    "category": "Furniture",
+    "description": "The Knoll Saarinen Executive Conference Chair is a modern and ergonomic chair, perfect for your office or conference room with its timeless design. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "FUR-KNO-KNO-014",
+      "Catalog category": "Furniture",
+      "Catalog weight": "10",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 23520,
+    "price": 19990,
+    "stock": 32,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-14-1.webp",
+    "images": [
+      "/products/catalog-14-1.webp",
+      "/products/catalog-14-2.webp",
+      "/products/catalog-14-3.webp"
+    ]
+  },
+  {
+    "sku": "SI-0015",
+    "name": "Wooden Bathroom Sink With Mirror",
+    "brand": "Bath Trends",
+    "category": "Furniture",
+    "description": "The Wooden Bathroom Sink with Mirror is a unique and stylish addition to your bathroom, featuring a wooden sink countertop and a matching mirror. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "FUR-BAT-WOO-015",
+      "Catalog category": "Furniture",
+      "Catalog weight": "10",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 29400,
+    "price": 24990,
+    "stock": 33,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-15-1.webp",
+    "images": [
+      "/products/catalog-15-1.webp",
+      "/products/catalog-15-2.webp",
+      "/products/catalog-15-3.webp"
+    ]
+  },
+  {
+    "sku": "SI-C041",
+    "name": "Alice's Adventures in Wonderland",
+    "brand": "Lewis Carroll",
+    "category": "Books",
+    "description": "A classic fantasy story presented with its historical 1865 cover. The illustration is a genuine photograph or historical scan of the named product. This academic listing has sample INR prices excluding tax and sample inventory; no actual sale is offered.",
+    "specifications": {
+      "Type": "Books",
+      "Catalog edition": "Historical cover / demonstration listing",
+      "Image license": "Public domain",
+      "Image credit": "Lewis Carroll"
+    },
+    "original_price": 410,
+    "price": 349,
+    "stock": 21,
+    "min_stock": 5,
+    "supplier": "Academic sample collection",
+    "image": "/products/commons-alice-s-adventures-in-wonderland.jpg",
+    "images": [
+      "/products/commons-alice-s-adventures-in-wonderland.jpg"
+    ]
+  },
+  {
+    "sku": "SI-C042",
+    "name": "Pride and Prejudice",
+    "brand": "Jane Austen",
+    "category": "Books",
+    "description": "A classic novel presented with its historic title-page scan. The illustration is a genuine photograph or historical scan of the named product. This academic listing has sample INR prices excluding tax and sample inventory; no actual sale is offered.",
+    "specifications": {
+      "Type": "Books",
+      "Catalog edition": "Historical cover / demonstration listing",
+      "Image license": "Public domain",
+      "Image credit": "Jane Austen (1775-1817)"
+    },
+    "original_price": 470,
+    "price": 399,
+    "stock": 21,
+    "min_stock": 5,
+    "supplier": "Academic sample collection",
+    "image": "/products/commons-pride-and-prejudice.jpg",
+    "images": [
+      "/products/commons-pride-and-prejudice.jpg"
+    ]
+  },
+  {
+    "sku": "SI-C043",
+    "name": "The Jungle Book",
+    "brand": "Rudyard Kipling",
+    "category": "Books",
+    "description": "A collection of classic animal stories illustrated with the 1894 cover. The illustration is a genuine photograph or historical scan of the named product. This academic listing has sample INR prices excluding tax and sample inventory; no actual sale is offered.",
+    "specifications": {
+      "Type": "Books",
+      "Catalog edition": "Historical cover / demonstration listing",
+      "Image license": "Public domain",
+      "Image credit": "Rudyard Kipling"
+    },
+    "original_price": 350,
+    "price": 299,
+    "stock": 21,
+    "min_stock": 5,
+    "supplier": "Academic sample collection",
+    "image": "/products/commons-the-jungle-book.jpg",
+    "images": [
+      "/products/commons-the-jungle-book.jpg"
+    ]
+  },
+  {
+    "sku": "SI-C044",
+    "name": "Treasure Island",
+    "brand": "Robert Louis Stevenson",
+    "category": "Books",
+    "description": "A classic adventure novel with a historical 1911 cover image. The illustration is a genuine photograph or historical scan of the named product. This academic listing has sample INR prices excluding tax and sample inventory; no actual sale is offered.",
+    "specifications": {
+      "Type": "Books",
+      "Catalog edition": "Historical cover / demonstration listing",
+      "Image license": "Public domain",
+      "Image credit": "N. C. Wyeth"
+    },
+    "original_price": 390,
+    "price": 329,
+    "stock": 21,
+    "min_stock": 5,
+    "supplier": "Academic sample collection",
+    "image": "/products/commons-treasure-island.jpg",
+    "images": [
+      "/products/commons-treasure-island.jpg"
+    ]
+  },
+  {
+    "sku": "SI-C045",
+    "name": "The Time Machine",
+    "brand": "H. G. Wells",
+    "category": "Books",
+    "description": "A classic science-fiction novel shown with a historical cover. The illustration is a genuine photograph or historical scan of the named product. This academic listing has sample INR prices excluding tax and sample inventory; no actual sale is offered.",
+    "specifications": {
+      "Type": "Books",
+      "Catalog edition": "Historical cover / demonstration listing",
+      "Image license": "Public domain",
+      "Image credit": "Author Herbert George Wells\n\nPublisher William Heinemann"
+    },
+    "original_price": 330,
+    "price": 279,
+    "stock": 21,
+    "min_stock": 5,
+    "supplier": "Academic sample collection",
+    "image": "/products/commons-the-time-machine.jpg",
+    "images": [
+      "/products/commons-the-time-machine.jpg"
+    ]
+  },
+  {
+    "sku": "SI-0106",
+    "name": "Apple Watch Series 4 Gold",
+    "brand": "Apple",
+    "category": "Accessories",
+    "description": "The Apple Watch Series 4 in Gold is a stylish and advanced smartwatch with features like heart rate monitoring, fitness tracking, and a beautiful Retina display. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "MOB-APP-APP-106",
+      "Catalog category": "Accessories",
+      "Catalog weight": "6",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 23520,
+    "price": 19990,
+    "stock": 28,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-106-1.webp",
+    "images": [
+      "/products/catalog-106-1.webp",
+      "/products/catalog-106-2.webp",
+      "/products/catalog-106-3.webp"
+    ]
+  },
+  {
+    "sku": "SI-0108",
+    "name": "iPhone 12 Silicone Case with MagSafe Plum",
+    "brand": "Apple",
+    "category": "Accessories",
+    "description": "The iPhone 12 Silicone Case with MagSafe in Plum is a stylish and protective case designed for the iPhone 12. It features MagSafe technology for easy attachment of accessories. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "MOB-APP-IPH-108",
+      "Catalog category": "Accessories",
+      "Catalog weight": "7",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 2340,
+    "price": 1990,
+    "stock": 30,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-108-1.webp",
+    "images": [
+      "/products/catalog-108-1.webp",
+      "/products/catalog-108-2.webp",
+      "/products/catalog-108-3.webp"
+    ]
+  },
+  {
+    "sku": "SI-0172",
+    "name": "Blue Women's Handbag",
+    "brand": "Fashionista",
+    "category": "Accessories",
+    "description": "The Blue Women's Handbag is a stylish and spacious accessory for everyday use. With a vibrant blue color and multiple compartments, it combines fashion and functionality. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "WOM-FAS-BLU-172",
+      "Catalog category": "Accessories",
+      "Catalog weight": "7",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 3520,
+    "price": 2990,
+    "stock": 30,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-172-1.webp",
+    "images": [
+      "/products/catalog-172-1.webp",
+      "/products/catalog-172-2.webp",
+      "/products/catalog-172-3.webp"
+    ]
+  },
+  {
+    "sku": "SI-0154",
+    "name": "Black Sun Glasses",
+    "brand": "Fashion Shades",
+    "category": "Accessories",
+    "description": "The Black Sun Glasses are a classic and stylish choice, featuring a sleek black frame and tinted lenses. They provide both UV protection and a fashionable look. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "SUN-FAS-BLA-154",
+      "Catalog category": "Accessories",
+      "Catalog weight": "1",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 1750,
+    "price": 1490,
+    "stock": 44,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-154-1.webp",
+    "images": [
+      "/products/catalog-154-1.webp",
+      "/products/catalog-154-2.webp",
+      "/products/catalog-154-3.webp"
+    ]
+  },
+  {
+    "sku": "SI-0093",
+    "name": "Brown Leather Belt Watch",
+    "brand": "Fashion Timepieces",
+    "category": "Accessories",
+    "description": "The Brown Leather Belt Watch is a stylish timepiece with a classic design. Featuring a genuine leather strap and a sleek dial, it adds a touch of sophistication to your look. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "MEN-FAS-BRO-093",
+      "Catalog category": "Accessories",
+      "Catalog weight": "10",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 4690,
+    "price": 3990,
+    "stock": 3,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-93-1.webp",
+    "images": [
+      "/products/catalog-93-1.webp",
+      "/products/catalog-93-2.webp",
+      "/products/catalog-93-3.webp"
+    ]
+  },
+  {
+    "sku": "SI-0001",
+    "name": "Essence Mascara Lash Princess",
+    "brand": "Essence",
+    "category": "Beauty and personal care",
+    "description": "The Essence Mascara Lash Princess is a popular mascara known for its volumizing and lengthening effects. Achieve dramatic lashes with this long-lasting and cruelty-free formula. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "BEA-ESS-ESS-001",
+      "Catalog category": "Beauty and personal care",
+      "Catalog weight": "4",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 810,
+    "price": 690,
+    "stock": 19,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-1-1.webp",
+    "images": [
+      "/products/catalog-1-1.webp"
+    ]
+  },
+  {
+    "sku": "SI-0002",
+    "name": "Eyeshadow Palette with Mirror",
+    "brand": "Glamour Beauty",
+    "category": "Beauty and personal care",
+    "description": "The Eyeshadow Palette with Mirror offers a versatile range of eyeshadow shades for creating stunning eye looks. With a built-in mirror, it's convenient for on-the-go makeup application. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "BEA-GLA-EYE-002",
+      "Catalog category": "Beauty and personal care",
+      "Catalog weight": "9",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 1520,
+    "price": 1290,
+    "stock": 3,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-2-1.webp",
+    "images": [
+      "/products/catalog-2-1.webp"
+    ]
+  },
+  {
+    "sku": "SI-0003",
+    "name": "Powder Canister",
+    "brand": "Velvet Touch",
+    "category": "Beauty and personal care",
+    "description": "The Powder Canister is a finely milled setting powder designed to set makeup and control shine. With a lightweight and translucent formula, it provides a smooth and matte finish. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "BEA-VEL-POW-003",
+      "Catalog category": "Beauty and personal care",
+      "Catalog weight": "8",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 1160,
+    "price": 990,
+    "stock": 21,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-3-1.webp",
+    "images": [
+      "/products/catalog-3-1.webp"
+    ]
+  },
+  {
+    "sku": "SI-0118",
+    "name": "Attitude Super Leaves Hand Soap",
+    "brand": "Attitude",
+    "category": "Beauty and personal care",
+    "description": "Attitude Super Leaves Hand Soap is a natural and nourishing hand soap enriched with the goodness of super leaves. It cleanses and moisturizes your hands, leaving them feeling fresh and soft. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "SKI-ATT-ATT-118",
+      "Catalog category": "Beauty and personal care",
+      "Catalog weight": "1",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 460,
+    "price": 390,
+    "stock": 40,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-118-1.webp",
+    "images": [
+      "/products/catalog-118-1.webp",
+      "/products/catalog-118-2.webp",
+      "/products/catalog-118-3.webp"
+    ]
+  },
+  {
+    "sku": "SI-0120",
+    "name": "Vaseline Men Body and Face Lotion",
+    "brand": "Vaseline",
+    "category": "Beauty and personal care",
+    "description": "Vaseline Men Body and Face Lotion is a specially formulated lotion designed to provide long-lasting moisture to men's skin. It absorbs quickly and helps keep the skin hydrated and healthy. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "SKI-VAS-VAS-120",
+      "Catalog category": "Beauty and personal care",
+      "Catalog weight": "4",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 580,
+    "price": 490,
+    "stock": 42,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-120-1.webp",
+    "images": [
+      "/products/catalog-120-1.webp",
+      "/products/catalog-120-2.webp",
+      "/products/catalog-120-3.webp"
+    ]
+  },
+  {
+    "sku": "SI-0137",
+    "name": "American Football",
+    "brand": "Everyday Essentials",
+    "category": "Sports and fitness",
+    "description": "The American Football is a classic ball used in American football games. It is designed for throwing and catching, making it an essential piece of equipment for the sport. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "SPO-BRD-AME-137",
+      "Catalog category": "Sports and fitness",
+      "Catalog weight": "2",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 1750,
+    "price": 1490,
+    "stock": 27,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-137-1.webp",
+    "images": [
+      "/products/catalog-137-1.webp"
+    ]
+  },
+  {
+    "sku": "SI-0140",
+    "name": "Basketball",
+    "brand": "Everyday Essentials",
+    "category": "Sports and fitness",
+    "description": "The Basketball is a standard ball used in basketball games. It is designed for dribbling, shooting, and passing in the game of basketball, suitable for both indoor and outdoor play. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "SPO-BRD-BAS-140",
+      "Catalog category": "Sports and fitness",
+      "Catalog weight": "7",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 1160,
+    "price": 990,
+    "stock": 30,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-140-1.webp",
+    "images": [
+      "/products/catalog-140-1.webp"
+    ]
+  },
+  {
+    "sku": "SI-0143",
+    "name": "Cricket Bat",
+    "brand": "Everyday Essentials",
+    "category": "Sports and fitness",
+    "description": "The Cricket Bat is an essential piece of cricket equipment used by batsmen to hit the cricket ball. It is made of wood and comes in various sizes and designs. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "SPO-BRD-CRI-143",
+      "Catalog category": "Sports and fitness",
+      "Catalog weight": "10",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 2340,
+    "price": 1990,
+    "stock": 33,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-143-1.webp",
+    "images": [
+      "/products/catalog-143-1.webp"
+    ]
+  },
+  {
+    "sku": "SI-0147",
+    "name": "Football",
+    "brand": "Everyday Essentials",
+    "category": "Sports and fitness",
+    "description": "The Football, also known as a soccer ball, is the standard ball used in the sport of football (soccer). It is designed for kicking and passing in the game. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "SPO-BRD-FOO-147",
+      "Catalog category": "Sports and fitness",
+      "Catalog weight": "1",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 1400,
+    "price": 1190,
+    "stock": 3,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-147-1.webp",
+    "images": [
+      "/products/catalog-147-1.webp"
+    ]
+  },
+  {
+    "sku": "SI-0152",
+    "name": "Tennis Racket",
+    "brand": "Everyday Essentials",
+    "category": "Sports and fitness",
+    "description": "The Tennis Racket is an essential piece of equipment used in the sport of tennis. It features a frame with strings and a grip, allowing players to hit the tennis ball. Demonstration listing: prices and inventory are sample data, and listed prices exclude tax.",
+    "specifications": {
+      "SKU": "SPO-BRD-TEN-152",
+      "Catalog category": "Sports and fitness",
+      "Catalog weight": "7",
+      "Demonstration": "Sample prices and inventory; no real payment"
+    },
+    "original_price": 3870,
+    "price": 3290,
+    "stock": 42,
+    "min_stock": 5,
+    "supplier": "DummyJSON demonstration catalog",
+    "image": "/products/catalog-152-1.webp",
+    "images": [
+      "/products/catalog-152-1.webp"
+    ]
+  }
+]
